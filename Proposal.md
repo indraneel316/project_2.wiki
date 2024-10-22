@@ -49,13 +49,23 @@ The Products page serves as the final results display for NutriNinja. It showcas
 
 <img width="1000" alt="Screenshot 2024-10-22 at 1 08 25 AM" src="https://github.com/user-attachments/assets/c3237838-a341-4dd6-8832-d13503735e65">
 
+### # View Facebook Food Images
+
 ![image](https://github.com/user-attachments/assets/28837b11-d40f-4bcc-8ec6-4a156e7eb346)
+
+### Custom Ingredients Input:
 
 ![image](https://github.com/user-attachments/assets/2f176b92-b0b9-4d13-837c-ebb72746eb53)
 
+### Calorie Tracking:
+
 ![image](https://github.com/user-attachments/assets/596ecec5-2152-493e-8a3d-6ecebeaa9e1b)
 
+### Allergen Detection:
+
 ![image](https://github.com/user-attachments/assets/7977abae-e72c-4975-8049-9a52bf0f5e4d)
+
+### Dietary Recommendations
 
 ![image](https://github.com/user-attachments/assets/0b17ba91-d42e-42f7-982f-48bc8b4deac1)
 
