@@ -61,7 +61,7 @@ The Products page serves as the final results display for NutriNinja. It showcas
 
 ![image](https://github.com/user-attachments/assets/596ecec5-2152-493e-8a3d-6ecebeaa9e1b)
 
-### Allergen Detection:
+### Allergen Detection & Social Sharing::
 
 ![image](https://github.com/user-attachments/assets/7977abae-e72c-4975-8049-9a52bf0f5e4d)
 
