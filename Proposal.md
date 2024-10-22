@@ -35,7 +35,7 @@ The Sign Up page offers a simple and intuitive interface for new users. It featu
 The Sign In page is designed for returning users. It includes fields for email and password entry. Users can log in directly or opt for Facebook authentication by selecting the "Login with Facebook" button. This feature provides a seamless login experience, leveraging Facebook credentials for easy access to the app.
 <img width="1000" alt="image (1)" src="https://github.com/user-attachments/assets/b5acc04a-f9a3-42a6-b419-6dbf0a7f5e83">
 
-Product/Result Page:
+## Product/Result Page
 The Products page serves as the final results display for NutriNinja. It showcases analyzed food items with visually appealing cards. Each card includes key metrics such as calories, fats, carbohydrates, and proteins.
 
 <img width="1000" alt="Screenshot 2024-10-22 at 1 08 25 AM" src="https://github.com/user-attachments/assets/c3237838-a341-4dd6-8832-d13503735e65">
