@@ -9,7 +9,7 @@ Welcome to the project_2 wiki!
 
 
 # App Purpose
-NutriNinja serves as a personal nutrition assistant, dedicated to providing accessible and informed food choices for everyone. The app empowers users with the knowledge needed for healthier living by simplifying complex nutritional information into actionable insights. With real-time analysis, NutriNinja helps users understand meal content, plan diets, and achieve health goals more easily.
+NutriNinja serves as a personal nutrition assistant, dedicated to providing accessible and informed food choices for everyone. The app empowers users with the knowledge needed for healthier living by simplifying complex nutritional information into actionable insights. With real-time analysis, our application helps users understand meal content, plan diets, and achieve health goals more easily.
 
 With NutriNinja, you can create a personal account to maintain and track your dietary history. Our app uses Facebook authentication for easy sign-in and can scan your Facebook photos to provide nutritional values if you choose. By leveraging AI technology, NutriNinja recognizes food items from your photos and provides detailed nutritional information including calories, macronutrients, vitamins, and minerals instantly. With a user-friendly interface and access to a comprehensive food database, NutriNinja is perfect for anyone looking to enhance their diet and well-being.
 
@@ -22,7 +22,7 @@ The following flowchart demonstrates how users interact with the app and how res
 
 
 ## Home Page
-The prominent header features the NutriNinja logo in red, alongside a navigation menu with links to Home, About, Product, Contact, Users, and Sign In options. The main headline, "Discover Nutrition with Precision," highlights the app's capabilities, and a "Learn More" button encourages further exploration.
+The home page includes a navigation menu with links to Home, About, Product, Contact, Users, and Sign In options. The main headline, "Discover Nutrition with Precision", highlights the app's capabilities, and a "Learn More" button encourages further exploration.
 <img width="1000" alt="Screenshot 2024-10-21 at 9 15 35 PM" src="https://github.com/user-attachments/assets/38f2aabd-6d7d-459e-9444-9505c2fc9ff8">
 
 
