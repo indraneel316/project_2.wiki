@@ -1,38 +1,6 @@
 Welcome to the project_2 wiki!
 
-# Welcome to the project_2 wiki!
 
-[[_TOC_]]
-
-## Group 1
-
-1. Tanu Priya - ki7085
-2. Indraneel Parthasarathy - vo2786
-3. Sri Vidya Rani Narala - oj1211
-
-## App Purpose
-
-NutriNinja serves as a personal nutrition assistant...
-
-## Interface Mockup
-
-Before exploring the website mockup...
-
-### Home Page
-
-The prominent header features the NutriNinja logo...
-
-### Sign Up Page
-
-The Sign Up page offers a simple and intuitive interface...
-
-### Sign In Page
-
-The Sign In page is designed for returning users...
-
-### Product/Result Page
-
-The Products page serves as the final results display...
 # Group 1
 
 1. Tanu Priya - ki7085
