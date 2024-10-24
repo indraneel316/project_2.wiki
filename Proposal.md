@@ -57,13 +57,16 @@ The Photos page serves as the final results display for NutriNinja.
 <img width="1000" alt="image1" src="https://github.com/user-attachments/assets/6baf5fb4-eb7b-4df7-875f-033c55aa75ba">
 
 
+
 ### Food Item Recognized by Google Vision API:
 
 ![image2](https://github.com/user-attachments/assets/b753430c-a0be-4fc4-be30-ed980c4fd059)
 
 
+
 ### Recipe Recommendations:
 ![image3](https://github.com/user-attachments/assets/e0cee0d0-c636-4f0e-a0d5-534de667c0b5)
+
 
 
 ### Detailed Step-by-Step recipe selected by the user:
