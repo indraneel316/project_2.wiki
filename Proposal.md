@@ -69,7 +69,7 @@ The Photos page serves as the final results display for NutriNinja.
 
 
 
-### Detailed Step-by-Step recipe selected by the user:
+### Detailed Step-by-Step Recipe Selected By The User:
 
 ![image4](https://github.com/user-attachments/assets/85dc35bb-611e-4917-acae-02bdb3f6fc99)
 
