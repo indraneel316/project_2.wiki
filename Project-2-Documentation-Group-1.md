@@ -5,7 +5,7 @@
 
 - **Application Name**: NutriNinja
 - **Deployed Application URL**: [(https://frontend1-dot-nutrininja-443507.uw.r.appspot.com/)](#)
-- ** Team Members:**
+- **Team Members:**
      - Tanu Priya - ki7085
      - Indraneel Parthasarathy - vo2786
      - Sri Vidya Rani Narala - oj1211
@@ -13,20 +13,21 @@
 ---
 
 ### **2. Description**
+- **here**
 
-- **Commit History**
+### **3. Commit History and Issue Board Evolution**
+- **Commit History screenshots**
   - ![image](https://github.com/user-attachments/assets/37a16a33-a29f-416f-81c7-f256536c3cb9)
   - ![image](https://github.com/user-attachments/assets/2c5fc89f-d78b-4fd4-a50f-bc9bc00af3ff)
   - ![image](https://github.com/user-attachments/assets/beaa1afd-f3c6-47ee-8b37-4b0063d5c62b)
 
   
-- **Issue Board Evolution**
+- **Issue Board screenshots**
   - ![image](https://github.com/user-attachments/assets/9f5aea02-c1f9-493a-ad6a-104a0644e39b)
   - ![image](https://github.com/user-attachments/assets/18f83954-d34a-4260-8217-be5fb608f672)
 
-  
-- **Major Code Files**
-  - List of Components:
+### **4. Major Code Files**  
+- **Navigation to Components and their description**
     - `index.js`: Entry point for the application.
     - `app.js`: Main logic and routing.
     - `database.js`: Handles database interactions.
@@ -173,11 +174,15 @@ Its versatility ensures smooth integration with Google Cloud tools, including Vi
 ---
 
 ### **5. Code Styling and Comments**
-    Screenshots for reference:
+### Screenshots for reference:
 
   - ![image](https://github.com/user-attachments/assets/3f7b3916-252c-49f4-a464-8dbc9ddbe96a)
+  - ![image](https://github.com/user-attachments/assets/e551a194-0734-4b3c-9935-03014b327408)
+  - ![image](https://github.com/user-attachments/assets/35d4d139-81f8-4331-bb04-0599b38bfb40)
+  - ![image](https://github.com/user-attachments/assets/c4323790-9319-42d5-b6c3-a75cd7387570)
 
-  - Code is fully commented, explaining functionality at all levels.
+  
+- **The code includes sufficient comments to help other developers understand its functionality. Best styling practices were followed to ensure responsiveness on mobile devices, and inline styling was avoided to mitigate the risk of cross-scripting attacks.**
 
 ---
 
