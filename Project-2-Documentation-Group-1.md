@@ -44,6 +44,9 @@ NutriNinja
   - ![image](https://github.com/user-attachments/assets/698505e8-8755-4c4f-96bd-edc0cb0dde2c)
   - ![image](https://github.com/user-attachments/assets/b7d7f51a-e8f7-4fe7-b725-5b9e5fe0523b)
   - ![image](https://github.com/user-attachments/assets/bc8d46b0-ba6b-40c3-81ce-867da8199d86)
+  - ![Uploading image.png…]()
+  - 
+
 
 
   
