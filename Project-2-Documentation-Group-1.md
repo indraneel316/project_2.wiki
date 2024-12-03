@@ -1,4 +1,4 @@
-NutriNinja
+### **NutriNinja
 ---
 
 ### **1. Intro**
@@ -22,7 +22,7 @@ NutriNinja
 
   
 - **Major Code Files**
-  - List each file and its function:
+  - List of Components:
     - `index.js`: Entry point for the application.
     - `app.js`: Main logic and routing.
     - `database.js`: Handles database interactions.
@@ -121,10 +121,14 @@ Its versatility ensures smooth integration with Google Cloud tools, including Vi
   - ![image](https://github.com/user-attachments/assets/08cf914d-78e0-43c5-a7b7-42c89775052c)
   
 - **Part 2: Data Operations**
-  - **Data Addition**: Description and screenshots.
-  - **Data Update**: Description and screenshots.
-  - **Data Deletion**: Description and screenshots.
-  - **Queries**: Explanation of queries performed by the app.
+  - **Data Addition**: 
+
+
+  - **Data Update**: 
+
+  - **Data Deletion**: 
+
+
 
 ---
 
