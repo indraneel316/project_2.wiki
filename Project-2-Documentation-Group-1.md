@@ -16,8 +16,7 @@
 #### **Test Credentials**
 The following credentials are provided for testing purposes:
 
-- **Email**: `nvidya121@gmail.com`
-- **Password**: `Snowflake@1`
+- **Posted on Canvas. Please refer to it.**
 
 #### **Login Guide**
 1. **Log in to [Facebook](https://www.facebook.com/)**:
