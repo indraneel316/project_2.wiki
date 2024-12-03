@@ -48,12 +48,12 @@ The following credentials are provided for testing purposes:
 Welcome to **NutriNinja**, your one-stop solution for a personalized culinary experience! With NutriNinja, you can:
 
 - Seamlessly integrate your Facebook account to access food photos.
-- Explore recipes using public URLs or manual uploads.
+- Explore recipes using facebook photos or manual uploads.
 - Redefine your cooking journey, one dish at a time!
 
 #### Key Features
 
-1. **Photo Access and Selection**: Select food photos from your Facebook account, use a public URL, or upload images directly.
+1. **Photo Access and Selection**: Select food photos from your Facebook account or upload images directly.
 
 2. **Food Recognition**: Utilizes Google Vision API to identify and label food items in your photos.
 
