@@ -1,10 +1,14 @@
-### **NutriNinja
+### NutriNinja
 ---
 
 ### **1. Intro**
 
 - **Application Name**: NutriNinja
 - **Deployed Application URL**: [(https://frontend1-dot-nutrininja-443507.uw.r.appspot.com/)](#)
+- ** Team Members:
+     Tanu Priya - ki7085
+     Indraneel Parthasarathy - vo2786
+     Sri Vidya Rani Narala - oj1211
 
 ---
 
@@ -71,6 +75,8 @@
   - ![image](https://github.com/user-attachments/assets/a353fd23-5be3-46a8-b71a-ce68b2ac67b1)
   - ![image](https://github.com/user-attachments/assets/0236f0d4-692e-4dc5-98ae-faa1298a08ce)
   - ![image](https://github.com/user-attachments/assets/e2ea60c7-c7f2-4369-b8f2-7d484792f464)
+  - ![image](https://github.com/user-attachments/assets/b6f796fe-c332-4515-9a8c-3202d45aad56)
+
 
   
 - **Database Data**
@@ -121,8 +127,7 @@ Its versatility ensures smooth integration with Google Cloud tools, including Vi
   - ![image](https://github.com/user-attachments/assets/08cf914d-78e0-43c5-a7b7-42c89775052c)
   
 - **Part 2: Data Operations**
-  - **Data Addition**: 
-
+  - **Data Addition**:
 
   - **Data Update**: 
 
