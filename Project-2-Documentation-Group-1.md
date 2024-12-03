@@ -219,7 +219,9 @@ This system integrates a user-friendly frontend with a robust backend for managi
 **Network Calls**: Backend activity showcasing request and response cycles.
   ![Network Call 1](https://github.com/user-attachments/assets/0585eebe-873f-44b3-bed6-79affe8e967c)
 
-### Facebook Integration
+---
+
+## 6. Facebook Integration
 
 **Facebook Post**: State prior to adding images to Facebook.
   ![Before Facebook Post](https://github.com/user-attachments/assets/0236f0d4-692e-4dc5-98ae-faa1298a08ce)
@@ -238,7 +240,7 @@ This system integrates a user-friendly frontend with a robust backend for managi
 
 ---
 
-## 6. Google Database
+## 7. Google Database
 
 ### Part 1: Setup and Structure
 
@@ -318,7 +320,7 @@ Before and after data removal processes:
 
 ---
 
-## 7. Code Styling, Comments, and Structure
+## 8. Code Styling, Comments, and Structure
 
 ### Reference Code Screenshots
 
@@ -344,7 +346,7 @@ Before and after data removal processes:
 
 ---
 
-## 8. Code
+## 9. Code
 
 **Repository URL**
 
@@ -354,7 +356,7 @@ Here is the link to the code repository where the complete project and its compo
 
 ---
 
-## 9. YouTube Video
+## 10. YouTube Video
 
 **Demonstration Video**
 
@@ -364,7 +366,7 @@ Watch the demonstration video to see the NutriNinja application in action and le
 
 ---
 
-## 10. Analytics
+## 11. Analytics
 
 **Analytics Report**
 
