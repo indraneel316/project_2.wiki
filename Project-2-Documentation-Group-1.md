@@ -74,10 +74,16 @@ NutriNinja
 
   
 - **Database Data**
-  - Screenshots of data stored in Google Firestore/Datastore.
+  - Screenshots of data stored in Google Firestore
+  - ![image](https://github.com/user-attachments/assets/13fabb38-1992-4220-89e6-f021fefd7c3d)
+  - 
+
   
 - **Google Vision API Usage**
   - Screenshots showing API calls, responses, and outputs.
+  - ![image](https://github.com/user-attachments/assets/e77e3880-f52a-43a2-b2da-0fd9391c5301)
+  - ![image](https://github.com/user-attachments/assets/aca91cbc-8218-492c-80b9-d0aeeacac772)
+
 
 ---
 
