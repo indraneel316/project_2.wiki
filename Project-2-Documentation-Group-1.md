@@ -39,7 +39,7 @@
 
 - **Home Page - This is our app's landing page :**
   - ![image](https://github.com/user-attachments/assets/62f67a1b-ce26-48f4-aaec-a32d8d7f7086)
-- **About Page - Describes what our app does: **
+- **About Page - Describes what our app does:**
   - ![image](https://github.com/user-attachments/assets/872dcb89-a279-4431-9f25-9c0891964746)
 - **Contact Us - Users could submit any queries using Contact Us Form**
   - ![image](https://github.com/user-attachments/assets/97edf5ea-01cb-4bc4-a470-174770bc6eab)
@@ -49,17 +49,9 @@
   - ![image](https://github.com/user-attachments/assets/96bc714b-7f1c-450c-8901-c03a4a6de2e1)
 - **UI after user sign's in- providing user to sign out**
   - ![image](https://github.com/user-attachments/assets/5e09ca05-46dd-4d4b-8f45-ed6422e2b7cf)
-- ****
+- **Dashboard - Main Component where user's could upload an image and get the recipe analysis**
   - ![image](https://github.com/user-attachments/assets/698505e8-8755-4c4f-96bd-edc0cb0dde2c)
-- **User Demonstration**
-  - ![image](https://github.com/user-attachments/assets/b7d7f51a-e8f7-4fe7-b725-5b9e5fe0523b)
-- **User Demonstration**
-  - ![image](https://github.com/user-attachments/assets/bc8d46b0-ba6b-40c3-81ce-867da8199d86)
-- **User Demonstration**
-  - ![image](https://github.com/user-attachments/assets/381b89a9-d9c0-494f-9e57-c06cd8a84b6e)
-- **User Demonstration**
-  - ![image](https://github.com/user-attachments/assets/ff589358-838a-413b-93b4-a8b3f1c91685)
-- **User Demonstration**
+- **Picture Depicting after food image upload. Here the user is also given a choice to change the uploaded image**
   - ![image](https://github.com/user-attachments/assets/0775c8c9-e35c-4e15-aeb1-b50d75a4e969)
 - **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/80071f64-3252-4bd2-80d8-ee6bddfd2d25)
