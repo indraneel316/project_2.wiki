@@ -382,7 +382,7 @@ Here is the link to the code repository where the complete project and its compo
 
 Watch the demonstration video to see the NutriNinja application in action and learn more about its functionality:
 
-- [Watch the Demonstration](link)
+- [Watch the Demonstration](https://youtu.be/nhGhUPueYtA?si=FwkaHAsKy0pBwvud)
 
 ---
 
