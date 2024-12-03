@@ -79,7 +79,8 @@ NutriNinja
   - ![image](https://github.com/user-attachments/assets/cf9560cc-1ccd-4d1d-baf5-65fa82b01c30)
   - ![image](https://github.com/user-attachments/assets/3c269e25-e8b4-48a2-bb96-7617922ab011)
   - ![image](https://github.com/user-attachments/assets/af499578-cfbe-4d7e-99cb-899b190798a7)
-
+  - ![image](https://github.com/user-attachments/assets/67ea9ef4-7913-4f51-821f-5e0f78e0cef8)
+  - ![image](https://github.com/user-attachments/assets/08cf914d-78e0-43c5-a7b7-42c89775052c)
 
 
   
@@ -88,8 +89,7 @@ NutriNinja
   - ![image](https://github.com/user-attachments/assets/e77e3880-f52a-43a2-b2da-0fd9391c5301)
   - ![image](https://github.com/user-attachments/assets/aca91cbc-8218-492c-80b9-d0aeeacac772)
   - ![image](https://github.com/user-attachments/assets/f5c051fc-c068-4f81-9636-e5419167e73d)
-  - 
-
+  - ![image](https://github.com/user-attachments/assets/272ebf5f-c31c-4811-95db-8fbb5dbd7ea7)
 
 
 ---
@@ -97,8 +97,28 @@ NutriNinja
 ### **4. Google Database**
 
 - **Part 1: Setup and Structure**
-  - Description of chosen Google Database (Firestore or Datastore).
-  - Structure of stored data (e.g., JSON, collections, documents).
+
+### Why Firestore for a Recipe-Generating App
+
+Firestore is ideal for our app because it:
+
+- **Supports Google Vision API**: Seamlessly integrates to store and process image analysis results (e.g., ingredient recognition).
+- **Real-time Sync**: Enables live recipe updates for users.
+- **NoSQL Flexibility**: Stores recipes efficiently as structured documents.
+- **Scalable and Reliable**: Handles growing user data effortlessly.
+- **Offline Access**: Lets users view and edit recipes without internet connectivity.
+- **Secure Integration**: Works with Firebase Auth for user data security. 
+
+Its versatility ensures smooth integration with Google Cloud tools, including Vision API, for a robust app experience.
+
+### Structure of stored data:
+
+  - ![image](https://github.com/user-attachments/assets/13fabb38-1992-4220-89e6-f021fefd7c3d)
+  - ![image](https://github.com/user-attachments/assets/cf9560cc-1ccd-4d1d-baf5-65fa82b01c30)
+  - ![image](https://github.com/user-attachments/assets/3c269e25-e8b4-48a2-bb96-7617922ab011)
+  - ![image](https://github.com/user-attachments/assets/af499578-cfbe-4d7e-99cb-899b190798a7)
+  - ![image](https://github.com/user-attachments/assets/67ea9ef4-7913-4f51-821f-5e0f78e0cef8)
+  - ![image](https://github.com/user-attachments/assets/08cf914d-78e0-43c5-a7b7-42c89775052c)
   
 - **Part 2: Data Operations**
   - **Data Addition**: Description and screenshots.
