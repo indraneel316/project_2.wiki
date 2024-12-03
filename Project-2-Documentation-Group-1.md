@@ -51,22 +51,16 @@
   - ![image](https://github.com/user-attachments/assets/5e09ca05-46dd-4d4b-8f45-ed6422e2b7cf)
 - **Dashboard - Main Component where user's could upload an image and get the recipe analysis**
   - ![image](https://github.com/user-attachments/assets/698505e8-8755-4c4f-96bd-edc0cb0dde2c)
-- **Picture Depicting after food image upload. Here the user is also given a choice to change the uploaded image**
+- **Picture depicting after food image upload. Here the user is also given a choice to change the uploaded image**
   - ![image](https://github.com/user-attachments/assets/0775c8c9-e35c-4e15-aeb1-b50d75a4e969)
-- **User Demonstration**
+- **Select the uploaded image and proceed clicking on analyze photo**
   - ![image](https://github.com/user-attachments/assets/80071f64-3252-4bd2-80d8-ee6bddfd2d25)
-- **User Demonstration**
+- **A loader is displayed to the user until the image is analyzed and response is fetched using the Google Vision Api**
   - ![image](https://github.com/user-attachments/assets/25fb5ef1-d93e-4afd-8341-7d6103cf5ca1)
-- **User Demonstration**
-  - ![image](https://github.com/user-attachments/assets/967c1c4c-0892-4376-b442-81219b5bb769)
-- **User Demonstration**
+- **User is displayed with the analyzed recipe ingredients. Furthermore, user could add extra ingredients of their choice**
   - ![image](https://github.com/user-attachments/assets/0706c09e-3050-4839-9171-777b05e347eb)
-- **User Demonstration**
-  - ![image](https://github.com/user-attachments/assets/d9d2662c-9397-418f-a558-0a4b583bada7)
-- **User Demonstration**
+- **Additionally, user preferences such as diet, cuisine and allergens are taken into consideration**
   - ![image](https://github.com/user-attachments/assets/66b8b89e-7743-4d77-be22-72fa3b8ab26d)
-- **User Demonstration**
-  - ![image](https://github.com/user-attachments/assets/b09d6b1d-5fd5-4055-8c12-df6cd0d8822e)
 - **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/047b258a-991e-4f84-b4f4-db8ede94b6f6)
 - **User Demonstration**
