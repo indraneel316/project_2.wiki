@@ -100,8 +100,8 @@ Click below to start your journey:
 
 ### **Backend Components**
 
-    - [filterFoodPhotos.js](https://github.com/indraneel316/project_2_group_1/blob/m2/backend/middleware/filterFoodPhotos.js)
-    - [users.js](https://github.com/indraneel316/project_2_group_1/blob/m2/backend/routes/users.js)
+  - [filterFoodPhotos.js](https://github.com/indraneel316/project_2_group_1/blob/m2/backend/middleware/filterFoodPhotos.js)
+  - [users.js](https://github.com/indraneel316/project_2_group_1/blob/m2/backend/routes/users.js)
 
 #### **Express Router**
 - **Purpose**: Provides API endpoints for managing user profiles, photos, and photo analysis data.
