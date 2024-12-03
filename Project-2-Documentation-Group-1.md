@@ -4,7 +4,7 @@
 ### **1. Intro**
 
 - **Application Name**: NutriNinja
-- **Deployed Application URL**: [(https://frontend1-dot-nutrininja-443507.uw.r.appspot.com/)](#)
+- **Deployed Application URL**: [(https://frontend1-dot-nutrininja-443507.uw.r.appspot.com)](#)
 - **Team Members:**
      - Tanu Priya - ki7085
      - Indraneel Parthasarathy - vo2786
@@ -13,7 +13,50 @@
 ---
 
 ### **2. Description**
-- **here**
+
+## NutriNinja: Your Personal Cooking Assistant
+
+---
+## **Introduction**
+
+Welcome to **NutriNinja**, your one-stop solution for a personalized culinary experience! With NutriNinja, you can:
+
+- Seamlessly integrate your Facebook account to access food photos.  
+- Explore recipes using public URLs or manual uploads.  
+- Redefine your cooking journey, one dish at a time!
+
+---
+
+## **Key Features**
+
+1. **Photo Access and Selection**  
+   - Select food photos from your Facebook account, use a public URL, or upload images directly.
+
+2. **Food Recognition**  
+   - Leverages Google Vision API to identify and label food items in your photos.
+
+3. **Recipe Suggestions**  
+   - Powered by OpenAI API to provide personalized recipe recommendations based on identified food items.
+
+4. **Interactive Recipe Exploration**  
+   - View detailed recipes with step-by-step instructions for an exceptional cooking experience.
+
+---
+
+## **Why NutriNinja?**
+
+NutriNinja combines cutting-edge technology with a user-friendly design to bring the joy of cooking to everyone. Whether you're a seasoned chef or a beginner, our app makes exploring, preparing, and enjoying meals effortless and delightful.
+
+---
+
+## **Join Our Culinary Revolution**
+
+Join thousands of users creating delicious meals and making informed cooking decisions every day. With NutriNinja, you’re not just cooking—you’re embarking on a smarter, more personalized culinary journey.  
+
+Click below to start your journey:  
+**[[Explore Recipes](https://frontend1-dot-nutrininja-443507.uw.r.appspot.com)](#)**
+
+--- 
 
 ### **3. Commit History and Issue Board Evolution**
 - **Commit History screenshots**
