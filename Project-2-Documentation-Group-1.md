@@ -341,13 +341,13 @@ Before and after data removal processes:
 **Styled Code 1**: Illustrates styling consistency and appropriate in-line comments.
   ![Styled Code 1](https://github.com/user-attachments/assets/3f7b3916-252c-49f4-a464-8dbc9ddbe96a)
 
-**Styled Code 2**: Emphasizes code coherence and structure clarity.
+**Styled Code 2**: Sample Code to demonstrates code coherence and structure clarity.
   ![Styled Code 2](https://github.com/user-attachments/assets/e551a194-0734-4b3c-9935-03014b327408)
 
-**Styled Code 3**: Demonstrates adherence to standard coding guidelines.
+**Styled Code 3**: Sample Code to demonstrate adherence to standard coding guidelines.
   ![Styled Code 3](https://github.com/user-attachments/assets/35d4d139-81f8-4331-bb04-0599b38bfb40)
 
-**Styled Code 4**: Displays strategic implementation of functions.
+**Styled Code 4**: Displays implementations of functions.
   ![Styled Code 4](https://github.com/user-attachments/assets/c4323790-9319-42d5-b6c3-a75cd7387570)
 
 **Styled Code 5**: Backend File Structure.
