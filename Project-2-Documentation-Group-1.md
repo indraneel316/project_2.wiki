@@ -59,23 +59,19 @@ NutriNinja
   - ![image](https://github.com/user-attachments/assets/e2c01c64-f5df-4d48-b2da-b3dd7492169e)
   - ![image](https://github.com/user-attachments/assets/24ebbfcb-244b-42ee-a74c-f0024acf66c2)
   - ![image](https://github.com/user-attachments/assets/fb666840-8ef1-4a27-9fff-59b103d7b006)
-
-
-
-
-
-
-
-
-
-
-
-
-
+  - ![image](https://github.com/user-attachments/assets/0585eebe-873f-44b3-bed6-79affe8e967c)
+  - ![image](https://github.com/user-attachments/assets/d6e65b7d-f915-42bc-bf64-5137f80a3f5e)
+  - ![image](https://github.com/user-attachments/assets/1ee9b139-ce4a-42b3-aeb8-f5087868b19b)
+  - 
 
   
 - **Image Addition Demonstration**
-  - Screenshot after adding a new image to Facebook and the resulting output.
+  - Screenshot after adding a new image to Facebook and the resulting output :
+     
+  - ![image](https://github.com/user-attachments/assets/a353fd23-5be3-46a8-b71a-ce68b2ac67b1)
+  - ![image](https://github.com/user-attachments/assets/0236f0d4-692e-4dc5-98ae-faa1298a08ce)
+  - ![image](https://github.com/user-attachments/assets/e2ea60c7-c7f2-4369-b8f2-7d484792f464)
+
   
 - **Database Data**
   - Screenshots of data stored in Google Firestore/Datastore.
