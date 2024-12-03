@@ -350,10 +350,12 @@ Before and after data removal processes:
 **Styled Code 4**: Displays strategic implementation of functions.
   ![Styled Code 4](https://github.com/user-attachments/assets/c4323790-9319-42d5-b6c3-a75cd7387570)
 
-**Styled Code 5**: Further elaboration on existing processes.
+**Styled Code 5**: Backend File Structure.
+
   ![Styled Code 5](https://github.com/user-attachments/assets/fc8af275-22de-4fa7-ba7c-c9a08144ebd4)
 
-**Styled Code 6**: Insight into repeated function optimization and reuse.
+**Styled Code 6**: Frontend File Structure.
+
   ![Styled Code 6](https://github.com/user-attachments/assets/42a1b016-656b-4dec-bf65-618b097ac77c)
 
 **The code includes sufficient comments to help other developers understand its functionality. Best styling practices were followed to ensure responsiveness on mobile devices, and inline styling was avoided to mitigate the risk of cross-scripting attacks.**
