@@ -94,6 +94,17 @@ Join thousands of users creating delicious meals and making informed cooking dec
 - **Resolved image upload bugs and optimized recipe suggestions**:
   ![Issue Board 2](https://github.com/user-attachments/assets/18f83954-d34a-4260-8217-be5fb608f672)
 
+- **Image Hash Problem**:
+  ![Issue Board 3](https://github.com/user-attachments/assets/2317c5a7-32fb-46a0-9f59-db240b4d44a3)
+
+- **Delete Functionality Feature For Custom Upload**:
+  ![Issue Board 4](https://github.com/user-attachments/assets/990a541f-cb59-4ad9-ab27-7d0323848d36)
+
+- **All Issues Closed**:
+  ![Issue Board 5](https://github.com/user-attachments/assets/b0015f11-ab8f-4e81-b800-b3a6e33ce05c)
+
+
+
 ---
 
 ## 4. Major Code Files
