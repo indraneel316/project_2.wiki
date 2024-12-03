@@ -4,7 +4,7 @@
 ### **1. Intro**
 
 - **Application Name**: NutriNinja
-- **Deployed Application URL**: [https://frontend1-dot-nutrininja-443507.uw.r.appspot.com](#)
+- **Deployed Application URL**: [https://frontend1-dot-nutrininja-443507.uw.r.appspot.com](https://frontend1-dot-nutrininja-443507.uw.r.appspot.com)
 - **Team Members:**
      - Tanu Priya - ki7085
      - Indraneel Parthasarathy - vo2786
@@ -54,7 +54,7 @@ NutriNinja combines cutting-edge technology with a user-friendly design to bring
 Join thousands of users creating delicious meals and making informed cooking decisions every day. With NutriNinja, you’re not just cooking—you’re embarking on a smarter, more personalized culinary journey.  
 
 Click below to start your journey:  
-**[[Explore Recipes](https://frontend1-dot-nutrininja-443507.uw.r.appspot.com)](#)**
+**[[Explore Recipes](https://frontend1-dot-nutrininja-443507.uw.r.appspot.com)]**
 
 --- 
 
