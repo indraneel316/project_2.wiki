@@ -70,14 +70,73 @@ Click below to start your journey:
   - ![image](https://github.com/user-attachments/assets/18f83954-d34a-4260-8217-be5fb608f672)
 
 ### **4. Major Code Files**  
-- **Navigation to Components and their description:**
-    #### Frontend
-    -[userPhotos.jsx](https://github.com/indraneel316/project_2_group_1/blob/m2/frontend/src/pages/UserPhotos.jsx)
-    -[tabContent.js](https://github.com/indraneel316/project_2_group_1/blob/m2/frontend/src/pages/TabContent.js)
 
-    #### Backend
-    -[filterFoodPhotos.js](https://github.com/indraneel316/project_2_group_1/blob/m2/backend/middleware/filterFoodPhotos.js)
-    -[users.js](https://github.com/indraneel316/project_2_group_1/blob/m2/backend/routes/users.js)
+### **Frontend Components**
+
+ - [userPhotos.jsx](https://github.com/indraneel316/project_2_group_1/blob/m2/frontend/src/pages/UserPhotos.jsx)
+ - [tabContent.js](https://github.com/indraneel316/project_2_group_1/blob/m2/frontend/src/pages/TabContent.js)
+
+#### **UserPhotos Component**
+- **Purpose**: Manages the user experience for reviewing food photos, including uploading, analyzing, and managing photos.
+- **Features**:
+  - Displays photos in a grid format using `PhotoCard` components.
+  - Fetches user-specific photos and saved analysis data from the backend.
+  - Allows uploading new photos via `CustomUpload`.
+  - Provides options to analyze selected photos, save results, and suggest recipes based on identified ingredients.
+  - Includes modals for viewing photo details, managing ingredients, viewing recipe suggestions, and confirming photo removal.
+  - Handles and displays error messages to the user.
+
+#### **TabContent Component**
+- **Purpose**: Displays the content for the active tab in the photo details modal.
+- **Features**:
+  - Supports three main tabs:
+    - **Photo**: Displays the selected photo and enables photo analysis.
+    - **Analysis**: Manages detected ingredients, custom ingredient addition, and dietary preferences.
+    - **Recipe Suggestions**: Displays recipes generated based on ingredients and allows users to save analyzed data.
+  - Includes an interactive interface for managing ingredients and dietary preferences.
+  - Provides functionality to fetch and display recipe suggestions based on photo data.
+
+---
+
+### **Backend Components**
+
+    - [filterFoodPhotos.js](https://github.com/indraneel316/project_2_group_1/blob/m2/backend/middleware/filterFoodPhotos.js)
+    - [users.js](https://github.com/indraneel316/project_2_group_1/blob/m2/backend/routes/users.js)
+
+#### **Express Router**
+- **Purpose**: Provides API endpoints for managing user profiles, photos, and photo analysis data.
+- **Endpoints**:
+  - **PUT `/profile`**:
+    - Updates user profile details such as name, email, and profile picture.
+    - Stores updated information in Firestore.
+  - **GET `/photos`**:
+    - Fetches photos associated with a user based on their email.
+  - **PUT `/add-photo/:email`**:
+    - Validates whether a photo is food-related using the Google Vision API.
+    - Uploads validated photos to an S3 bucket and associates them with the user's profile.
+  - **POST `/save-results`**:
+    - Saves or updates photo analysis data in Firestore.
+  - **GET `/retrieve-results`**:
+    - Retrieves saved photo analysis data for a user.
+  - **DELETE `/remove-photo`**:
+    - Removes a specific photo from a user's profile and updates Firestore records.
+
+#### **Photo Processing Utilities**
+- **Google Vision Integration**:
+  - Utilizes the Vision API's `labelDetection` feature to identify food-related images.
+  - Matches image labels with predefined food-related keywords to classify the content.
+- **S3 Upload and Retrieval**:
+  - Ensures photos are uniquely stored in an S3 bucket using SHA-256 hashes of image content.
+  - Verifies if a photo already exists in S3 before uploading.
+- **Helper Functions**:
+  - **`filterFoodPhotos`**: Processes photo inputs and ensures only food-related images are stored in S3.
+  - **`downloadImage`**: Downloads image content from a URL.
+  - **`convertImageToBase64`**: Converts images to Base64 encoding for processing.
+
+---
+
+### **System Overview**
+This system integrates a user-friendly frontend with a robust backend for managing food photos. The frontend provides an interactive interface for users to upload, analyze, and manage photos, while the backend handles data validation, storage, and retrieval efficiently. The Google Vision API and firestore storage enhance photo classification and secure storage, ensuring a seamless experience for users.
 
 ---
 
@@ -217,13 +276,17 @@ Its versatility ensures smooth integration with Google Cloud tools, including Vi
 
 ---
 
-### **7. Code Styling and Comments**
-### Screenshots for reference:
+### **7. Code Styling, Comments and Structure**
+
+#### Screenshots for reference:
 
   - ![image](https://github.com/user-attachments/assets/3f7b3916-252c-49f4-a464-8dbc9ddbe96a)
   - ![image](https://github.com/user-attachments/assets/e551a194-0734-4b3c-9935-03014b327408)
   - ![image](https://github.com/user-attachments/assets/35d4d139-81f8-4331-bb04-0599b38bfb40)
   - ![image](https://github.com/user-attachments/assets/c4323790-9319-42d5-b6c3-a75cd7387570)
+  - ![image](https://github.com/user-attachments/assets/fc8af275-22de-4fa7-ba7c-c9a08144ebd4)
+  - ![image](https://github.com/user-attachments/assets/42a1b016-656b-4dec-bf65-618b097ac77c)
+
 
   
 - **The code includes sufficient comments to help other developers understand its functionality. Best styling practices were followed to ensure responsiveness on mobile devices, and inline styling was avoided to mitigate the risk of cross-scripting attacks.**
