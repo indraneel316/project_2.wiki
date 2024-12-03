@@ -16,8 +16,8 @@
 #### **Test Credentials**
 The following credentials are provided for testing purposes:
 
-- **Email**: `testuser@sample.com`
-- **Password**: `Test1234!`
+- **Email**: `nvidya121@gmail.com`
+- **Password**: `Snowflake@1`
 
 #### **Login Guide**
 1. **Log in to [Facebook](https://www.facebook.com/)**:
@@ -226,6 +226,15 @@ This system integrates a user-friendly frontend with a robust backend for managi
 
 **Facebook Fetch**: Fetching newly posted image data.
   ![After Facebook Fetch](https://github.com/user-attachments/assets/b6f796fe-c332-4515-9a8c-3202d45aad56)
+
+**Two User Authentication Interaction**
+* User 1
+  - ![image](https://github.com/user-attachments/assets/e199646d-0ea0-4a53-8b9c-e8bbb727ab4d)
+  - ![image](https://github.com/user-attachments/assets/466833c9-d20e-4d11-ae9e-de19f68aca3c)
+
+* User 2
+
+
 
 ---
 
