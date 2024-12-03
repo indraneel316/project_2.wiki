@@ -14,10 +14,10 @@
 
 ### **2. Description**
 
-## NutriNinja: Your Personal Cooking Assistant
+#### NutriNinja: Your Personal Cooking Assistant
 
 ---
-## **Introduction**
+#### **Introduction**
 
 Welcome to **NutriNinja**, your one-stop solution for a personalized culinary experience! With NutriNinja, you can:
 
@@ -27,7 +27,7 @@ Welcome to **NutriNinja**, your one-stop solution for a personalized culinary ex
 
 ---
 
-## **Key Features**
+#### **Key Features**
 
 1. **Photo Access and Selection**  
    - Select food photos from your Facebook account, use a public URL, or upload images directly.
@@ -43,13 +43,13 @@ Welcome to **NutriNinja**, your one-stop solution for a personalized culinary ex
 
 ---
 
-## **Why NutriNinja?**
+#### **Why NutriNinja?**
 
 NutriNinja combines cutting-edge technology with a user-friendly design to bring the joy of cooking to everyone. Whether you're a seasoned chef or a beginner, our app makes exploring, preparing, and enjoying meals effortless and delightful.
 
 ---
 
-## **Join Our Culinary Revolution**
+#### **Join Our Culinary Revolution**
 
 Join thousands of users creating delicious meals and making informed cooking decisions every day. With NutriNinja, you’re not just cooking—you’re embarking on a smarter, more personalized culinary journey.  
 
