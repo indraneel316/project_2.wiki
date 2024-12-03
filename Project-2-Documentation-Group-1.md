@@ -4,7 +4,7 @@
 ### **1. Intro**
 
 - **Application Name**: NutriNinja
-- **Deployed Application URL**: [(https://frontend1-dot-nutrininja-443507.uw.r.appspot.com)](#)
+- **Deployed Application URL**: [https://frontend1-dot-nutrininja-443507.uw.r.appspot.com](#)
 - **Team Members:**
      - Tanu Priya - ki7085
      - Indraneel Parthasarathy - vo2786
