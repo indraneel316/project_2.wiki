@@ -36,7 +36,7 @@
 
 ---
 
-### **3. Demonstration of Application Working**
+### **5. Demonstration of Application Working**
 
 - **Home Page - This is our app's landing page :**
   - ![image](https://github.com/user-attachments/assets/62f67a1b-ce26-48f4-aaec-a32d8d7f7086)
@@ -103,7 +103,7 @@
 
 ---
 
-### **4. Google Database**
+### **6. Google Database**
 
 - **Part 1: Setup and Structure**
 
@@ -173,7 +173,7 @@ Its versatility ensures smooth integration with Google Cloud tools, including Vi
 
 ---
 
-### **5. Code Styling and Comments**
+### **7. Code Styling and Comments**
 ### Screenshots for reference:
 
   - ![image](https://github.com/user-attachments/assets/3f7b3916-252c-49f4-a464-8dbc9ddbe96a)
@@ -186,20 +186,20 @@ Its versatility ensures smooth integration with Google Cloud tools, including Vi
 
 ---
 
-### **6. Code**
+### **8. Code**
 
 - **Repository URL**
   - [[Repo URL click here](https://github.com/indraneel316/project_1_part_2/tree/m2)](#)
 
 ---
 
-### **7. YouTube Video**
+### **9. YouTube Video**
 
       - [link](link)
 
 ---
 
-### **8. Analytics**
+### **10. Analytics**
 
 - **Analytics Report**
   - [Analytics.pdf](Analytics.pdf)
