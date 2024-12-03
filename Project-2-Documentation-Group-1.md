@@ -163,8 +163,9 @@ Its versatility ensures smooth integration with Google Cloud tools, including Vi
   
   Screenshot of UI & DB after deleting food photo :
     
-  - 
-  - 
+  - ![image](https://github.com/user-attachments/assets/5651f0b4-e91f-4ea1-9273-ecc267e03f3f)
+
+  - ![image](https://github.com/user-attachments/assets/e25fd9c9-26ce-4297-bbe6-59c47d194303)
 
 
 ---
