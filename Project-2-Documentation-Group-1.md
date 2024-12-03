@@ -37,35 +37,60 @@
 
 ### **3. Demonstration of Application Working**
 
-- **User Demonstration**
+- **Home Page - This is our app's landing page :**
   - ![image](https://github.com/user-attachments/assets/62f67a1b-ce26-48f4-aaec-a32d8d7f7086)
+- **About Page - Describes what our app does: **
   - ![image](https://github.com/user-attachments/assets/872dcb89-a279-4431-9f25-9c0891964746)
+- **Contact Us - Users could submit any queries using Contact Us Form**
   - ![image](https://github.com/user-attachments/assets/97edf5ea-01cb-4bc4-a470-174770bc6eab)
+- **Sign-in - Already existing user sign-in form**
   - ![image](https://github.com/user-attachments/assets/566bf1b9-1be5-435b-9b04-c01344875709)
+- **Sign-up - New user sign up form**
   - ![image](https://github.com/user-attachments/assets/96bc714b-7f1c-450c-8901-c03a4a6de2e1)
+- **UI after user sign's in- providing user to sign out**
   - ![image](https://github.com/user-attachments/assets/5e09ca05-46dd-4d4b-8f45-ed6422e2b7cf)
+- ****
   - ![image](https://github.com/user-attachments/assets/698505e8-8755-4c4f-96bd-edc0cb0dde2c)
+- **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/b7d7f51a-e8f7-4fe7-b725-5b9e5fe0523b)
+- **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/bc8d46b0-ba6b-40c3-81ce-867da8199d86)
+- **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/381b89a9-d9c0-494f-9e57-c06cd8a84b6e)
+- **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/ff589358-838a-413b-93b4-a8b3f1c91685)
+- **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/0775c8c9-e35c-4e15-aeb1-b50d75a4e969)
+- **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/80071f64-3252-4bd2-80d8-ee6bddfd2d25)
+- **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/25fb5ef1-d93e-4afd-8341-7d6103cf5ca1)
+- **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/967c1c4c-0892-4376-b442-81219b5bb769)
+- **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/0706c09e-3050-4839-9171-777b05e347eb)
+- **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/d9d2662c-9397-418f-a558-0a4b583bada7)
+- **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/66b8b89e-7743-4d77-be22-72fa3b8ab26d)
+- **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/b09d6b1d-5fd5-4055-8c12-df6cd0d8822e)
+- **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/047b258a-991e-4f84-b4f4-db8ede94b6f6)
+- **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/b6e49cdc-3f40-4ce4-b150-a8650d2f0def)
+- **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/e2c01c64-f5df-4d48-b2da-b3dd7492169e)
+- **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/24ebbfcb-244b-42ee-a74c-f0024acf66c2)
+- **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/fb666840-8ef1-4a27-9fff-59b103d7b006)
+- **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/0585eebe-873f-44b3-bed6-79affe8e967c)
+- **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/d6e65b7d-f915-42bc-bf64-5137f80a3f5e)
+- **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/1ee9b139-ce4a-42b3-aeb8-f5087868b19b)
-  - 
 
   
 - **Image Addition Demonstration**
@@ -80,7 +105,7 @@
   
 - **Database Data**
   - Screenshots of data stored in Google Firestore
-  - ![image](https://github.com/user-attachments/assets/13fabb38-1992-4220-89e6-f021fefd7c3d)
+  - ![image](https://github.com/user-attachments/assets/90821ded-174a-43b9-8d13-b8b2fc9cecb3)
   - ![image](https://github.com/user-attachments/assets/cf9560cc-1ccd-4d1d-baf5-65fa82b01c30)
   - ![image](https://github.com/user-attachments/assets/3c269e25-e8b4-48a2-bb96-7617922ab011)
   - ![image](https://github.com/user-attachments/assets/af499578-cfbe-4d7e-99cb-899b190798a7)
