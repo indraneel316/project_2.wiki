@@ -4,7 +4,7 @@ NutriNinja
 ### **1. Intro**
 
 - **Application Name**: NutriNinja
-- **Deployed Application URL**: [(http://localhost:3000)](#)
+- **Deployed Application URL**: [(https://frontend1-dot-nutrininja-443507.uw.r.appspot.com/)](#)
 
 ---
 
