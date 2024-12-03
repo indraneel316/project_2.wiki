@@ -61,21 +61,15 @@
   - ![image](https://github.com/user-attachments/assets/0706c09e-3050-4839-9171-777b05e347eb)
 - **Additionally, user preferences such as diet, cuisine and allergens are taken into consideration**
   - ![image](https://github.com/user-attachments/assets/66b8b89e-7743-4d77-be22-72fa3b8ab26d)
-- **User Demonstration**
+- **Then once the user clicks on "Get Recipe Suggestion" button", recipe suggestions are fetched using the Open-ai api**
   - ![image](https://github.com/user-attachments/assets/047b258a-991e-4f84-b4f4-db8ede94b6f6)
-- **User Demonstration**
+- **User is provided with an option to save the recipe suggestion results**
   - ![image](https://github.com/user-attachments/assets/b6e49cdc-3f40-4ce4-b150-a8650d2f0def)
-- **User Demonstration**
-  - ![image](https://github.com/user-attachments/assets/e2c01c64-f5df-4d48-b2da-b3dd7492169e)
-- **User Demonstration**
+- **User is provided an option to delete the uploaded images **
   - ![image](https://github.com/user-attachments/assets/24ebbfcb-244b-42ee-a74c-f0024acf66c2)
-- **User Demonstration**
-  - ![image](https://github.com/user-attachments/assets/fb666840-8ef1-4a27-9fff-59b103d7b006)
-- **User Demonstration**
+- **Images depicting network calls :**
   - ![image](https://github.com/user-attachments/assets/0585eebe-873f-44b3-bed6-79affe8e967c)
-- **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/d6e65b7d-f915-42bc-bf64-5137f80a3f5e)
-- **User Demonstration**
   - ![image](https://github.com/user-attachments/assets/1ee9b139-ce4a-42b3-aeb8-f5087868b19b)
 
   
@@ -175,7 +169,7 @@ Its versatility ensures smooth integration with Google Cloud tools, including Vi
     
   - ![image](https://github.com/user-attachments/assets/5651f0b4-e91f-4ea1-9273-ecc267e03f3f)
 
-  - ![image](https://github.com/user-attachments/assets/e25fd9c9-26ce-4297-bbe6-59c47d194303)
+  - ![image](https://github.com/user-attachments/assets/87e953b5-eda1-475b-bba9-f4bb62c5647e)
 
 
 ---
