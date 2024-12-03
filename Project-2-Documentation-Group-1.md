@@ -11,10 +11,15 @@ NutriNinja
 ### **2. Description**
 
 - **Commit History**
-  - Screenshot of commit history.
+  - ![image](https://github.com/user-attachments/assets/37a16a33-a29f-416f-81c7-f256536c3cb9)
+  - ![image](https://github.com/user-attachments/assets/2c5fc89f-d78b-4fd4-a50f-bc9bc00af3ff)
+  - ![image](https://github.com/user-attachments/assets/beaa1afd-f3c6-47ee-8b37-4b0063d5c62b)
+
   
 - **Issue Board Evolution**
-  - 5 screenshots over time showing changes in the Issue board as work was done.
+  - ![image](https://github.com/user-attachments/assets/9f5aea02-c1f9-493a-ad6a-104a0644e39b)
+  - ![image](https://github.com/user-attachments/assets/18f83954-d34a-4260-8217-be5fb608f672)
+
   
 - **Major Code Files**
   - List each file and its function:
@@ -58,10 +63,8 @@ NutriNinja
 
 ### **5. Code Styling and Comments**
 
-- **Styling**
-  - Ensure consistent CamelCase styling throughout the code.
-  
-- **Comments**
+  - ![image](https://github.com/user-attachments/assets/3f7b3916-252c-49f4-a464-8dbc9ddbe96a)
+
   - Code is fully commented, explaining functionality at all levels.
 
 ---
@@ -69,39 +72,13 @@ NutriNinja
 ### **6. Code**
 
 - **Repository URL**
-  - [[Insert URL to Repository](http://localhost:3000)](#)
-  - Includes all code, HTML, images, and supporting files.
+  - [[Repo URL click here](https://github.com/indraneel316/project_1_part_2/tree/m2)](#)
 
 ---
 
 ### **7. YouTube Video**
 
-- **Video Contents**
-  1. **Introduction**
-     - Group members' full names.
-     - Course Number.
-     - Application Name.
-  2. **Proposal**
-     - Overview of the proposal.
-     - Achievements and challenges.
-     - Discussion on:
-       - Google PaaS (Cloud Run or GAE).
-       - Google Database (Firestore or Datastore).
-       - Google Vision API usage.
-  3. **GitHub**
-     - Remote repository commits.
-     - Issue board changes.
-  4. **Run Demonstration**
-     - Full demonstration of app functionalities.
-  5. **GAE Dashboard**
-     - Show usage information of the web app in Google Cloud PaaS Console.
-  6. **Database Usage**
-     - Screenshot of data stored, before and after alterations.
-  7. **Summary**
-     - Challenges faced and improvements.
-     - Key takeaways and lessons learned.
-  8. **Analytics**
-     - Reference to the PDF from the Analytics Report.
+      - link
 
 ---
 
