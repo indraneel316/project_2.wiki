@@ -118,13 +118,13 @@ NutriNinja
 
 ### **7. YouTube Video**
 
-      - link
+      - [link](link)
 
 ---
 
 ### **8. Analytics**
 
 - **Analytics Report**
-  - Upload the PDF described in the Analytics Report for this project.
+  - [Analytics.pdf](Analytics.pdf)
 
 ---
