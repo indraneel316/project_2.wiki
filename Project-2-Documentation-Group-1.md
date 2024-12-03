@@ -56,7 +56,12 @@ NutriNinja
   - ![image](https://github.com/user-attachments/assets/b09d6b1d-5fd5-4055-8c12-df6cd0d8822e)
   - ![image](https://github.com/user-attachments/assets/047b258a-991e-4f84-b4f4-db8ede94b6f6)
   - ![image](https://github.com/user-attachments/assets/b6e49cdc-3f40-4ce4-b150-a8650d2f0def)
-  - 
+  - ![image](https://github.com/user-attachments/assets/e2c01c64-f5df-4d48-b2da-b3dd7492169e)
+  - ![image](https://github.com/user-attachments/assets/24ebbfcb-244b-42ee-a74c-f0024acf66c2)
+  - ![image](https://github.com/user-attachments/assets/fb666840-8ef1-4a27-9fff-59b103d7b006)
+
+
+
 
 
 
