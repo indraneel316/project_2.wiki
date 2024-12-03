@@ -375,4 +375,4 @@ Watch the demonstration video to see the NutriNinja application in action and le
 
 View or download the analytics report to understand user interactions and application performance metrics:
 
-- [Download Analytics.pdf](Analytics.pdf)
+- [Analytics Implementation.pdf](https://github.com/user-attachments/files/17995180/Analytics.Implementation.pdf)
