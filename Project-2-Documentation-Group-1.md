@@ -11,6 +11,32 @@
   - Indraneel Parthasarathy - vo2786
   - Sri Vidya Rani Narala - oj1211
 
+### **Test Credentials and Login Guide**
+
+#### **Test Credentials**
+The following credentials are provided for testing purposes:
+
+- **Email**: `testuser@sample.com`
+- **Password**: `Test1234!`
+
+#### **Login Guide**
+1. **Log in to [Facebook](https://www.facebook.com/)**:
+   - Open a new tab in your browser.
+   - Navigate to [Facebook](https://www.facebook.com).
+   - Click on the **Login** button.
+   - Enter the provided test credentials and log in.
+
+2. **Access the Website**:
+   - After successfully logging into Facebook, open a new tab and navigate to our website - [NutriNinja](https://frontend1-dot-nutrininja-443507.uw.r.appspot.com/)
+
+3. **Use "Login with Facebook"**:
+   - On the website, locate 'Sign in' and click the **Login with Facebook** button.
+   - Follow the authentication prompts. If required, grant the necessary permissions.
+
+4. **Begin Testing**:
+   - Once authenticated, you will be redirected to the website's home page. You can now proceed with the testing process by navigating to our Dashboard.
+
+> **Important**: Ensure that you are logged out of your personal Facebook account before using the test credentials.
 ---
 
 ## 2. Description
@@ -195,10 +221,10 @@ This system integrates a user-friendly frontend with a robust backend for managi
 
 ### Facebook Integration
 
-**Before Facebook Post**: State prior to adding images to Facebook.
+**Facebook Post**: State prior to adding images to Facebook.
   ![Before Facebook Post](https://github.com/user-attachments/assets/0236f0d4-692e-4dc5-98ae-faa1298a08ce)
 
-**After Facebook Fetch**: Fetching newly posted image data.
+**Facebook Fetch**: Fetching newly posted image data.
   ![After Facebook Fetch](https://github.com/user-attachments/assets/b6f796fe-c332-4515-9a8c-3202d45aad56)
 
 ---
