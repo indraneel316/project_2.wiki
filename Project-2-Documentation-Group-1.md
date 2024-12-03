@@ -180,10 +180,9 @@ This system integrates a user-friendly frontend with a robust backend for managi
   
 - **Image Addition Demonstration**
   - Screenshot after adding a new image to Facebook and the resulting output :
-     
-  - ![image](https://github.com/user-attachments/assets/a353fd23-5be3-46a8-b71a-ce68b2ac67b1)
+  ####After posting in Facebook 
   - ![image](https://github.com/user-attachments/assets/0236f0d4-692e-4dc5-98ae-faa1298a08ce)
-  - ![image](https://github.com/user-attachments/assets/e2ea60c7-c7f2-4369-b8f2-7d484792f464)
+  ####Newly posted image is fetched
   - ![image](https://github.com/user-attachments/assets/b6f796fe-c332-4515-9a8c-3202d45aad56)
 
 
