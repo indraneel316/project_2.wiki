@@ -44,9 +44,27 @@ NutriNinja
   - ![image](https://github.com/user-attachments/assets/698505e8-8755-4c4f-96bd-edc0cb0dde2c)
   - ![image](https://github.com/user-attachments/assets/b7d7f51a-e8f7-4fe7-b725-5b9e5fe0523b)
   - ![image](https://github.com/user-attachments/assets/bc8d46b0-ba6b-40c3-81ce-867da8199d86)
-  - ![image](https://github.com/user-attachments/assets/0775c8c9-e35c-4e15-aeb1-b50d75a4e969)
   - ![image](https://github.com/user-attachments/assets/381b89a9-d9c0-494f-9e57-c06cd8a84b6e)
-  -  
+  - ![image](https://github.com/user-attachments/assets/ff589358-838a-413b-93b4-a8b3f1c91685)
+  - ![image](https://github.com/user-attachments/assets/0775c8c9-e35c-4e15-aeb1-b50d75a4e969)
+  - ![image](https://github.com/user-attachments/assets/80071f64-3252-4bd2-80d8-ee6bddfd2d25)
+  - ![image](https://github.com/user-attachments/assets/25fb5ef1-d93e-4afd-8341-7d6103cf5ca1)
+  - ![image](https://github.com/user-attachments/assets/967c1c4c-0892-4376-b442-81219b5bb769)
+  - ![image](https://github.com/user-attachments/assets/0706c09e-3050-4839-9171-777b05e347eb)
+  - ![image](https://github.com/user-attachments/assets/d9d2662c-9397-418f-a558-0a4b583bada7)
+  - ![image](https://github.com/user-attachments/assets/66b8b89e-7743-4d77-be22-72fa3b8ab26d)
+  - ![image](https://github.com/user-attachments/assets/b09d6b1d-5fd5-4055-8c12-df6cd0d8822e)
+  - ![image](https://github.com/user-attachments/assets/047b258a-991e-4f84-b4f4-db8ede94b6f6)
+  - ![image](https://github.com/user-attachments/assets/b6e49cdc-3f40-4ce4-b150-a8650d2f0def)
+  - ![image](https://github.com/user-attachments/assets/6fa29c57-9e6c-407f-8a6e-0f7a719706e6)
+
+
+
+
+
+
+
+
 
 
 
