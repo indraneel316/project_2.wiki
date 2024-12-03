@@ -279,13 +279,12 @@ Its versatility ensures smooth integration with Google Cloud tools, including Vi
 
 #### Screenshots for reference:
 
-  - ![image](https://github.com/user-attachments/assets/3f7b3916-252c-49f4-a464-8dbc9ddbe96a)
-  - ![image](https://github.com/user-attachments/assets/e551a194-0734-4b3c-9935-03014b327408)
-  - ![image](https://github.com/user-attachments/assets/35d4d139-81f8-4331-bb04-0599b38bfb40)
-  - ![image](https://github.com/user-attachments/assets/c4323790-9319-42d5-b6c3-a75cd7387570)
-  - ![image](https://github.com/user-attachments/assets/fc8af275-22de-4fa7-ba7c-c9a08144ebd4)
-  - ![image](https://github.com/user-attachments/assets/42a1b016-656b-4dec-bf65-618b097ac77c)
-
+* ![image](https://github.com/user-attachments/assets/3f7b3916-252c-49f4-a464-8dbc9ddbe96a)
+* ![image](https://github.com/user-attachments/assets/e551a194-0734-4b3c-9935-03014b327408)
+* ![image](https://github.com/user-attachments/assets/35d4d139-81f8-4331-bb04-0599b38bfb40)
+* ![image](https://github.com/user-attachments/assets/c4323790-9319-42d5-b6c3-a75cd7387570)
+* ![image](https://github.com/user-attachments/assets/fc8af275-22de-4fa7-ba7c-c9a08144ebd4)
+* ![image](https://github.com/user-attachments/assets/42a1b016-656b-4dec-bf65-618b097ac77c)
 
   
 - **The code includes sufficient comments to help other developers understand its functionality. Best styling practices were followed to ensure responsiveness on mobile devices, and inline styling was avoided to mitigate the risk of cross-scripting attacks.**
@@ -294,8 +293,7 @@ Its versatility ensures smooth integration with Google Cloud tools, including Vi
 
 ### **8. Code**
 
-- **Repository URL**
-  - [[Repo URL click here](https://github.com/indraneel316/project_1_part_2/tree/m2)](#)
+  - [[Repository URL](https://github.com/indraneel316/project_1_part_2/tree/m2)](#)
 
 ---
 
