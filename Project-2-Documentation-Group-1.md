@@ -5,10 +5,10 @@
 
 - **Application Name**: NutriNinja
 - **Deployed Application URL**: [(https://frontend1-dot-nutrininja-443507.uw.r.appspot.com/)](#)
-- ** Team Members:
-     Tanu Priya - ki7085
-     Indraneel Parthasarathy - vo2786
-     Sri Vidya Rani Narala - oj1211
+- ** Team Members:**
+     - Tanu Priya - ki7085
+     - Indraneel Parthasarathy - vo2786
+     - Sri Vidya Rani Narala - oj1211
 
 ---
 
@@ -65,7 +65,7 @@
   - ![image](https://github.com/user-attachments/assets/047b258a-991e-4f84-b4f4-db8ede94b6f6)
 - **User is provided with an option to save the recipe suggestion results**
   - ![image](https://github.com/user-attachments/assets/b6e49cdc-3f40-4ce4-b150-a8650d2f0def)
-- **User is provided an option to delete the uploaded images **
+- **User is provided an option to delete the uploaded images**
   - ![image](https://github.com/user-attachments/assets/24ebbfcb-244b-42ee-a74c-f0024acf66c2)
 - **Images depicting network calls :**
   - ![image](https://github.com/user-attachments/assets/0585eebe-873f-44b3-bed6-79affe8e967c)
@@ -90,8 +90,6 @@
   - ![image](https://github.com/user-attachments/assets/3c269e25-e8b4-48a2-bb96-7617922ab011)
   - ![image](https://github.com/user-attachments/assets/af499578-cfbe-4d7e-99cb-899b190798a7)
   - ![image](https://github.com/user-attachments/assets/67ea9ef4-7913-4f51-821f-5e0f78e0cef8)
-  - ![image](https://github.com/user-attachments/assets/08cf914d-78e0-43c5-a7b7-42c89775052c)
-
 
   
 - **Google Vision API Usage**
