@@ -128,16 +128,49 @@ Its versatility ensures smooth integration with Google Cloud tools, including Vi
   
 - **Part 2: Data Operations**
   - **Data Addition**:
+    Screenshot of UI & DB before new image upload :
+    
+  - ![image](https://github.com/user-attachments/assets/daa4c45b-a11e-4598-be28-9680a114355a)
+  - ![image](https://github.com/user-attachments/assets/ccab52c3-bc96-4b90-992e-e786674319f6)
+  
+  Screenshot of UI & DB after new image upload :
+    
+  - ![image](https://github.com/user-attachments/assets/6f7558a1-16d8-4a03-964e-925f39edd09c)
+  - ![image](https://github.com/user-attachments/assets/5359871d-2ead-4215-9eee-763474c0baa4)
 
-  - **Data Update**: 
+
+  - **Data Updation**:
+
+  Screenshot of UI & DB before analysis of food photo uploaded by the user:
+
+  - ![image](https://github.com/user-attachments/assets/c08a8be7-b843-4856-a6c4-373abdde48dc)
+  - ![image](https://github.com/user-attachments/assets/c5aeb941-cf79-44ce-b760-29a836a2fb86)
+
+
+ Screenshot of UI & DB after analysis of food photo uploaded by the user:
+
+  - ![image](https://github.com/user-attachments/assets/976ae296-2b29-4581-a55c-8cc9a6f9c04a)
+  - ![image](https://github.com/user-attachments/assets/e510e5b9-88e9-44f6-901f-ba9b3a47f4f1)
+  - ![image](https://github.com/user-attachments/assets/de7cf887-439d-43de-b78f-6ec36305f173)
+
 
   - **Data Deletion**: 
 
+  Screenshot of UI & DB before deleting food photo :
+    
+  - ![image](https://github.com/user-attachments/assets/6f7558a1-16d8-4a03-964e-925f39edd09c)
+  - ![image](https://github.com/user-attachments/assets/5359871d-2ead-4215-9eee-763474c0baa4)
+  
+  Screenshot of UI & DB after deleting food photo :
+    
+  - 
+  - 
 
 
 ---
 
 ### **5. Code Styling and Comments**
+    Screenshots for reference:
 
   - ![image](https://github.com/user-attachments/assets/3f7b3916-252c-49f4-a464-8dbc9ddbe96a)
 
