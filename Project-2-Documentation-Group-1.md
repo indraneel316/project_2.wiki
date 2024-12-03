@@ -70,12 +70,14 @@ Click below to start your journey:
   - ![image](https://github.com/user-attachments/assets/18f83954-d34a-4260-8217-be5fb608f672)
 
 ### **4. Major Code Files**  
-- **Navigation to Components and their description**
-    - `index.js`: Entry point for the application.
-    - `app.js`: Main logic and routing.
-    - `database.js`: Handles database interactions.
-    - `visionAPI.js`: Integrates Google Vision API.
-    - `frontend.js`: Handles UI interactions.
+- **Navigation to Components and their description:**
+    #### Frontend
+    -[userPhotos.jsx](https://github.com/indraneel316/project_2_group_1/blob/m2/frontend/src/pages/UserPhotos.jsx)
+    -[tabContent.js](https://github.com/indraneel316/project_2_group_1/blob/m2/frontend/src/pages/TabContent.js)
+
+    #### Backend
+    -[filterFoodPhotos.js](https://github.com/indraneel316/project_2_group_1/blob/m2/backend/middleware/filterFoodPhotos.js)
+    -[users.js](https://github.com/indraneel316/project_2_group_1/blob/m2/backend/routes/users.js)
 
 ---
 
@@ -170,7 +172,6 @@ Its versatility ensures smooth integration with Google Cloud tools, including Vi
   - ![image](https://github.com/user-attachments/assets/3c269e25-e8b4-48a2-bb96-7617922ab011)
   - ![image](https://github.com/user-attachments/assets/af499578-cfbe-4d7e-99cb-899b190798a7)
   - ![image](https://github.com/user-attachments/assets/67ea9ef4-7913-4f51-821f-5e0f78e0cef8)
-  - ![image](https://github.com/user-attachments/assets/08cf914d-78e0-43c5-a7b7-42c89775052c)
   
 - **Part 2: Data Operations**
   - **Data Addition**:
