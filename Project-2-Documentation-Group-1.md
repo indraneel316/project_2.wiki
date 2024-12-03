@@ -226,7 +226,7 @@ This system integrates a user-friendly frontend with a robust backend for managi
 **Facebook**: State prior to adding images to Facebook.
 ![Before Facebook Post](https://github.com/user-attachments/assets/7240d7d9-3124-43a7-a367-ef6614a59d6c)
 
-**Facebook Post**: State prior to adding images to Facebook.
+**Facebook Post**: Adding images to Facebook.
 ![After Facebook Post](https://github.com/user-attachments/assets/0236f0d4-692e-4dc5-98ae-faa1298a08ce)
 
 **Facebook Fetch**: Fetching newly posted image data.
